@@ -229,7 +229,7 @@ jobs:
           persist-credentials: false
 
       - name: Download the release manifest
-        uses: actions/download-artifact@v4
+        uses: actions/download-artifact@v8
         with:
           name: scalaapi-release-manifest-${{ github.ref_name }}
           path: ${{ runner.temp }}/release-manifest
@@ -249,7 +249,7 @@ jobs:
           echo "release manifest matches the release-metadata outputs"
 
       - name: Download image metadata
-        uses: actions/download-artifact@v4
+        uses: actions/download-artifact@v8
         with:
           name: scalaapi-release-images-${{ github.ref_name }}
           path: ${{ runner.temp }}/image-metadata
